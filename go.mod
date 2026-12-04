@@ -5,7 +5,7 @@ go 1.26.11
 require (
 	cuelang.org/go v0.18.0
 	github.com/charmbracelet/huh v1.0.1
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/gemaraproj/go-gemara v0.13.0
 	github.com/goccy/go-yaml v1.19.3-0.20260407131736-edee2f91616c
 	github.com/modelcontextprotocol/go-sdk v1.9.0
