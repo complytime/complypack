@@ -190,7 +190,7 @@ Performs three checks in sequence: syntax validation, contract validation (all `
 
 ### Test a policy
 
-Run a policy file's test suite with optional test-data schema validation:
+Run a policy file's test suite with optional test-data schema validations:
 
 ```bash
 # Run tests
