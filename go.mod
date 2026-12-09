@@ -1,6 +1,6 @@
 module github.com/complytime/complypack
 
-go 1.26.11
+go 1.26.12
 
 require (
 	cuelang.org/go v0.18.0
