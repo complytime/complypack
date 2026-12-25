@@ -3,7 +3,7 @@ module github.com/complytime/complypack
 go 1.26.12
 
 require (
-	cuelang.org/go v0.18.0
+	cuelang.org/go v0.18.1
 	github.com/charmbracelet/huh v1.0.1
 	github.com/charmbracelet/lipgloss v1.1.1
 	github.com/gemaraproj/go-gemara v0.13.0
@@ -92,7 +92,7 @@ require (
 	github.com/yosida95/uritemplate/v3 v3.0.2 // indirect
 	go.yaml.in/yaml/v3 v3.0.6 // indirect
 	golang.org/x/mod v0.43.0 // indirect
-	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
 	golang.org/x/oauth2 v0.38.0 // indirect
 	golang.org/x/sync v0.25.0 // indirect
 	golang.org/x/sys v0.51.0 // indirect
